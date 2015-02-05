@@ -1,0 +1,1 @@
+https://github.com/lmacken/liveusb-creator/issues/16
